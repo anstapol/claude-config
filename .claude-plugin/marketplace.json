@@ -11,7 +11,7 @@
       "name": "anstapol-config",
       "description": "My working rules, the unslop prose skill, and vendored copies of the third-party skills I use, injected or listed at session start.",
       "source": "./plugins/anstapol-config",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "category": "productivity"
     },
     {
@@ -19,7 +19,8 @@
       "description": "Ultra-compressed replies that keep technical terms, code and errors exact.",
       "source": {
         "source": "github",
-        "repo": "JuliusBrussee/caveman"
+        "repo": "JuliusBrussee/caveman",
+        "sha": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4"
       },
       "category": "productivity"
     },
@@ -28,7 +29,8 @@
       "description": "Runs analysis in a sandbox so large tool output stays out of the context window.",
       "source": {
         "source": "github",
-        "repo": "mksglu/context-mode"
+        "repo": "mksglu/context-mode",
+        "sha": "8b74cbba68a79e45170dd5866dee949fd6ddd8e1"
       },
       "category": "productivity"
     }

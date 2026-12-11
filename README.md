@@ -19,6 +19,13 @@ Three entries.
   code at session start, and the claude.ai plugin importer skips them, so they
   reach terminal sessions only
 
+Both upstream plugins are pinned to a commit with `sha`, because they run code
+in every session. To take their changes, review the upstream diff, then move
+the `sha` in `.claude-plugin/marketplace.json`.
+
+Changes to `anstapol-config` reach machines only when its `version` changes,
+in both `plugin.json` and `marketplace.json`. Bump it with every change.
+
 The third-party skills are copied in rather than referenced because the
 claude.ai importer only accepts plugins whose content lives in the marketplace
 repo itself. To refresh them:
@@ -32,7 +39,7 @@ git commit          # keep what you want
 ## Use it in the terminal
 
 Declared in [anstapol/dotfiles](https://github.com/anstapol/dotfiles) under
-`home/.claude/settings.json`, so a fresh machine installs everything on first
+`common/.claude/settings.json`, so a fresh machine installs everything on first
 run. By hand:
 
 ```
